@@ -27,8 +27,8 @@ Scrambles (white on top, green in front):
 | solver.cubeunstuck.com | 7 / <1s | 18 / <1s | 19 / <1s | 20 / 2s |
 | solvemycube.app | 9 / <1s | 22 / <1s | 21 / <1s | 22 / <1s |
 | cube-solver.org | 7 / 0.3s | 19 / 1.8s | 21 / 1.5s | 21 / 1.5s |
-| puzzletip.com | | | | |
-| twistycube.com | | | | |
+| puzzletip.com | 9 / <1s | 19 / 1s | 21 / 2s | 22 / 2s |
+| twistycube.com | 7 / <1s  | 19 / 1s | 20 / 1s | 21 / 2s |
 
 Some notes after testing these solvers.
 
